@@ -1,0 +1,1 @@
+https://learn.microsoft.com/en-us/azure-data-studio/extensions/sql-database-project-extension
